@@ -121,3 +121,12 @@ Many users asked (Issues [#41](https://github.com/warleysr/dechainer/issues/41),
 While Focus Mode is active:
 - An ongoing system notification displays your current phase (Focus / Short Break / Long Break), a live countdown, and a progress bar.
 - **One-Way Ratchet**: Starting a session, skipping a break, or resuming is always free. Pausing or ending a session prematurely requires your **Recovery Code**.
+
+---
+
+## 6. Quick Settings Tiles (Android Quick Settings)
+
+Both **Impulse Lock** and **Focus Mode** can be added directly to your Android Quick Settings shade for one-tap access:
+
+- **Impulse Lock Tile**: Triggers your configured Impulse Lock immediately in one tap (or displays the remaining lock time while active; active impulse blocks cannot be cancelled early).
+- **Focus Mode Tile**: Shows the current phase and remaining time, and lets you start, pause (while keeping apps suspended), resume, or skip breaks directly from Quick Settings.
